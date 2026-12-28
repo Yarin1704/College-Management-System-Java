@@ -22,9 +22,7 @@ built in a team of two: Omer Raz and Yarin Zygler.
 ## Run
 Requires JDK 15 or later (Git Bash, Linux or macOS):
 
-```
-javac -encoding utf-8 -d out $(find src -name "*.java")
-java -cp out OmerRazYarinZygler.Main
-```
+    javac -encoding utf-8 -d out $(find src -name "*.java")
+    java -cp out OmerRazYarinZygler.Main
 
 The included `college_data.ser` holds sample data: enter `Demo College` at the prompt.
